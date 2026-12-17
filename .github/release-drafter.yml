@@ -45,7 +45,7 @@ autolabeler:
     title:
       - '/^fix\(security\):/'
 
-change-template: '- $TITLE (#$NUMBER) @$AUTHOR'
+change-template: '- $CHANGE_TITLE ($CHANGE_REFERENCE) @$CHANGE_AUTHOR'
 
 template: |
   ## Changes
